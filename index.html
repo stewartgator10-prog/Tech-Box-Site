@@ -722,6 +722,52 @@ nav.stuck { border-bottom-color: var(--hair); }
   white-space: nowrap;
 }
 
+/* ── SHOP ───────────────────────────────────────────────────────
+   Ready-made templates and small tools, sold on the TechBox Shop site.
+   Sits right after Woodchuck: both are things you can buy today. */
+#shop { border-bottom: 1px solid var(--hair); }
+.shop-head { max-width: 62ch; }
+.shop-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2rem, 4.4vw, 3.4rem);
+  line-height: 1;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+}
+.shop-body { margin-top: 16px; color: var(--ink-2); }
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: clamp(26px, 4vw, 40px);
+}
+.shop-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  background: var(--paper-2);
+  border: 1px solid var(--hair);
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+  transition: transform .3s var(--ease), border-color .3s ease;
+}
+.shop-card:hover { transform: translateY(-2px); border-color: var(--ink-3); }
+.shop-kicker {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.shop-card-title { font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; line-height: 1.2; }
+.shop-card p { color: var(--ink-2); font-size: 15px; }
+.shop-go { margin-top: auto; font-weight: 700; }
+.shop-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+
 /* ── WORK ───────────────────────────────────────────────────── */
 .work-head {
   display: flex;
@@ -1287,6 +1333,7 @@ footer { background: var(--ink); color: rgba(244,242,238,.6); padding: 0 0 44px;
     <ul class="nav-links">
       <li><a href="#work">Work</a></li>
       <li><a href="#woodchuck">Woodchuck</a></li>
+      <li><a href="#shop">Shop</a></li>
       <li><a href="#range">Range</a></li>
       <li><a href="#approach">Approach</a></li>
       <li><a href="/blog/">Blog</a></li>
@@ -1424,6 +1471,38 @@ footer { background: var(--ink); color: rgba(244,242,238,.6); padding: 0 0 44px;
           <span class="wood-chip">Live in ~15 min</span>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SHOP ── -->
+<section id="shop">
+  <div class="wrap">
+    <div class="shop-head">
+      <div class="eyebrow">Ready-made</div>
+      <h2 class="shop-title">The TechBox Shop.</h2>
+      <p class="shop-body">
+        Not every job needs a custom build. The shop has spreadsheet templates and small
+        browser tools for jobs we see again and again — pay once, download, use it today.
+      </p>
+    </div>
+    <div class="shop-grid">
+      <a class="shop-card rise" href="https://techbox-shop.netlify.app/templates/">
+        <span class="shop-kicker">Templates</span>
+        <span class="shop-card-title">Pricing and job-costing workbooks for tree and landscape crews</span>
+        <p>Excel workbooks that turn your own costs into prices you can stand behind.</p>
+        <span class="shop-go">Browse templates <span class="arw">→</span></span>
+      </a>
+      <a class="shop-card rise" href="https://techbox-shop.netlify.app/tools/">
+        <span class="shop-kicker">Tools</span>
+        <span class="shop-card-title">Spreadsheet in, print-ready sheet out</span>
+        <p>Name badges, labels and tags from a list. Runs in your browser; your list is never uploaded.</p>
+        <span class="shop-go">Browse tools <span class="arw">→</span></span>
+      </a>
+    </div>
+    <div class="shop-actions">
+      <a class="btn btn-solid" href="https://techbox-shop.netlify.app/">Visit the shop</a>
+      <a class="btn btn-ghost" href="#contact">Need it built for you instead?</a>
     </div>
   </div>
 </section>
@@ -1911,6 +1990,7 @@ footer { background: var(--ink); color: rgba(244,242,238,.6); padding: 0 0 44px;
       <ul class="footer-links">
         <li><a href="#work">Work</a></li>
         <li><a href="#woodchuck">Woodchuck</a></li>
+        <li><a href="https://techbox-shop.netlify.app/">Shop</a></li>
         <li><a href="#range">Range</a></li>
         <li><a href="#approach">Approach</a></li>
         <li><a href="/blog/">Blog</a></li>
