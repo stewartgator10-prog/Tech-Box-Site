@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18356164135"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18356164135');
+</script>
+
+<title>Portfolio: AI and Software Built for Small Business | Tech Box Solutions</title>
+<meta name="description" content="The software and AI Tech Box Solutions has built for small businesses: a ten-agent Claude command center, a chip drop dispatch product, crew tools, dashboards and CRMs. Try the live demo.">
+<link rel="canonical" href="https://techboxsolution.com/portfolio/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#F4F2EE">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tech Box Solutions">
+<meta property="og:title" content="AI does the busywork. People make the call.">
+<meta property="og:description" content="The software and AI Tech Box Solutions has built for small businesses, with a live demo of a ten-agent command center.">
+<meta property="og:url" content="https://techboxsolution.com/portfolio/">
+<meta property="og:image" content="https://techboxsolution.com/assets/media/command-center.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="256x256" href="/assets/favicon-256.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/favicon-256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tech Box Solutions portfolio",
+  "url": "https://techboxsolution.com/portfolio/",
+  "description": "Software and AI built by Tech Box Solutions for small businesses.",
+  "publisher": { "@type": "ProfessionalService", "name": "Tech Box Solutions", "url": "https://techboxsolution.com/", "telephone": "+1-240-285-9512" },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "Monster Tree Command Center", "applicationCategory": "BusinessApplication", "operatingSystem": "Web browser", "url": "https://techbox-command-center-demo.netlify.app/", "description": "Back-office command center for a tree service, run by ten Claude agents with a human approval queue." } },
+      { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "Woodchuck", "applicationCategory": "BusinessApplication", "operatingSystem": "Web browser", "url": "https://woodchuck.techboxsolution.com/", "description": "Chip drop dispatch software for tree care companies, with two built-in Claude agents." } },
+      { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Replacement Tree Finder", "applicationCategory": "BusinessApplication", "operatingSystem": "Web browser", "url": "https://monster-tree-finder.netlify.app/", "description": "Crew tool that matches customers to the right replacement tree, with a Claude-maintained catalog." } },
+      { "@type": "ListItem", "position": 4, "item": { "@type": "WebSite", "name": "TechBox Shop", "url": "https://shop.techboxsolution.com/", "description": "Templates and small tools for owner-operators in the trades." } }
+    ]
+  }
+}
+</script>
+
+<style>
+:root {
+  --paper:    #F4F2EE;
+  --paper-2:  #EDEAE3;
+  --paper-3:  #E3DFD6;
+  --ink:      #0C1622;
+  --ink-2:    #525C6A;
+  --ink-3:    #8A929E;
+  --hair:     #D9D3CA;
+  --blue:     #2AA5EA;
+  --blue-ink: #0E6DA6;
+
+  /* Woodchuck's own brand green, lifted from the product site. Dark
+     enough (~7:1 on paper) to carry text as well as graphics, so unlike
+     --blue it needs no separate text variant. */
+  --wood:     #2F5A2E;
+  --wood-dim: #EAEFE6;
+
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body:    'Barlow', sans-serif;
+
+  --max:  1240px;
+  --gut:  clamp(20px, 5vw, 64px);
+  --ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  /* Nav is fixed — keep anchor targets clear of it. */
+  scroll-padding-top: 92px;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gut); }
+
+a { color: inherit; }
+
+::selection { background: var(--blue); color: #fff; }
+
+:focus-visible {
+  outline: 2px solid var(--blue-ink);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ── SHARED TYPE ────────────────────────────────────────────── */
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin-bottom: 26px;
+}
+.eyebrow::before {
+  content: '';
+  width: 22px;
+  height: 2px;
+  background: var(--blue);
+  flex: none;
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  line-height: .93;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2.6rem, 6.2vw, 5.2rem);
+  line-height: .95;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+}
+
+.lede {
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  line-height: 1.55;
+  color: var(--ink-2);
+  max-width: 62ch;
+}
+
+.accent { color: var(--blue-ink); }
+
+section { padding: clamp(88px, 12vw, 168px) 0; }
+
+.rule { height: 1px; background: var(--hair); border: 0; }
+
+/* ── NAV ────────────────────────────────────────────────────── */
+nav {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  background: rgba(244, 242, 238, .82);
+  backdrop-filter: saturate(180%) blur(14px);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color .3s ease, background .3s ease;
+}
+nav.stuck { border-bottom-color: var(--hair); }
+
+.nav-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 16px var(--gut);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.nav-logo { display: flex; align-items: center; gap: 11px; text-decoration: none; }
+.nav-logo-mark { width: 38px; height: 38px; object-fit: contain; }
+.nav-logo-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 19px;
+  letter-spacing: -.01em;
+  line-height: 1;
+}
+.nav-logo-tag {
+  display: block;
+  font-size: 10.5px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-top: 3px;
+}
+
+.nav-links { display: flex; gap: 30px; list-style: none; }
+.nav-links a {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink-2);
+  position: relative;
+  transition: color .2s ease;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: -5px;
+  width: 100%; height: 1.5px;
+  background: var(--blue);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform .35s var(--ease);
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+
+.nav-cta {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--paper);
+  background: var(--ink);
+  padding: 11px 20px;
+  border-radius: 100px;
+  white-space: nowrap;
+  transition: background .25s ease, transform .25s var(--ease);
+}
+.nav-cta:hover { background: var(--blue-ink); transform: translateY(-1px); }
+
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+
+/* Tap-to-call. Phones only — on a desktop a tel: link opens a dialer
+   app most people don't have, and the number is in the contact section. */
+.nav-call {
+  display: none;
+  place-items: center;
+  width: 40px; height: 40px;
+  flex: none;
+  border-radius: 50%;
+  border: 1px solid var(--hair);
+  color: var(--ink);
+  background: var(--paper);
+  transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+.nav-call:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+@media (max-width: 860px) {
+  .nav-links, .nav-logo-tag { display: none; }
+  .nav-call { display: grid; }
+}
+/* The logo, call button and CTA only just share a 375px phone. Below that
+   the CTA ran off the right edge, so tighten it first, then drop the
+   wordmark (the toolbox mark stays) on the narrowest screens. */
+@media (max-width: 400px) {
+  .nav-inner { gap: 12px; }
+  .nav-cta { padding: 10px 14px; letter-spacing: .06em; font-size: 13px; }
+}
+@media (max-width: 350px) {
+  .nav-logo-name { display: none; }
+}
+
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 14px 26px;
+  border-radius: 100px;
+  transition: transform .25s var(--ease), background .25s ease, color .25s ease;
+}
+.btn-solid { background: var(--ink); color: var(--paper); }
+.btn-solid:hover { background: var(--blue-ink); transform: translateY(-2px); }
+.btn-ghost { border: 1px solid var(--ink); color: var(--ink); }
+.btn-ghost:hover { background: var(--ink); color: var(--paper); transform: translateY(-2px); }
+
+/* ── FOOTER ─────────────────────────────────────────────────── */
+footer { background: var(--ink); color: rgba(244,242,238,.6); padding: 0 0 44px; }
+.footer-top {
+  border-top: 1px solid rgba(255,255,255,.11);
+  padding-top: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.footer-name { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; color: var(--paper); }
+.footer-tag { font-size: 13.5px; margin-top: 4px; }
+.footer-phone {
+  display: inline-block;
+  margin-top: 12px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--paper);
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--blue);
+  padding-bottom: 1px;
+  transition: color .2s ease;
+}
+.footer-phone:hover { color: var(--blue); }
+.footer-links { display: flex; gap: 26px; list-style: none; flex-wrap: wrap; }
+.footer-links a {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: rgba(244,242,238,.6);
+  transition: color .2s ease;
+}
+.footer-links a:hover { color: var(--blue); }
+.footer-base {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255,255,255,.08);
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+/* ── SCROLL REVEAL ──────────────────────────────────────────── */
+.rise { opacity: 0; transform: translateY(22px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+.rise.in { opacity: 1; transform: none; }
+
+/* ── REDUCED MOTION ─────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+  .word > span { animation: none !important; transform: none !important; }
+  .rise { opacity: 1 !important; transform: none !important; }
+  .marquee-track { animation: none !important; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   PORTFOLIO
+   Same tokens, type and rhythm as the homepage. The page is read by
+   two audiences — an owner deciding whether to call, and a reviewer
+   checking how seriously we take AI — so AI claims sit next to the
+   build that proves them, and every one maps to code we shipped.
+   ══════════════════════════════════════════════════════════════ */
+
+.nav-links a[aria-current="page"] { color: var(--ink); }
+.nav-links a[aria-current="page"]::after { transform: scaleX(1); }
+
+/* ── HERO ── */
+#p-hero { padding-top: clamp(118px, 11vw, 140px); padding-bottom: clamp(48px, 6vw, 72px); }
+.p-h1 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2.9rem, 8.4vw, 6.6rem);
+  line-height: .93;
+  letter-spacing: -.018em;
+  max-width: 15ch;
+  text-wrap: balance;
+}
+.p-h1 .accent { color: var(--blue-ink); }
+.p-lede { margin-top: clamp(20px, 3vw, 30px); font-size: clamp(1.05rem, 1.6vw, 1.3rem); color: var(--ink-2); max-width: 60ch; }
+
+.p-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--hair);
+  border: 1px solid var(--hair);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: clamp(36px, 5vw, 56px);
+}
+@media (max-width: 860px) { .p-stats { grid-template-columns: repeat(2, 1fr); } }
+.p-stat { background: var(--paper); padding: clamp(18px, 2.4vw, 28px); }
+.p-stat b {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--blue-ink);
+  font-variant-numeric: tabular-nums;
+}
+.p-stat span { display: block; margin-top: 8px; font-size: 14.5px; line-height: 1.45; color: var(--ink-2); }
+
+/* ── SECTION SHELL ── */
+.p-sec { padding: clamp(72px, 10vw, 128px) 0; }
+.p-sec.alt { background: var(--paper-2); border-block: 1px solid var(--hair); }
+.p-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2.3rem, 5.2vw, 4.2rem);
+  line-height: .95;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+  max-width: 20ch;
+}
+.p-title .accent { color: var(--blue-ink); }
+.p-sub { margin-top: 18px; color: var(--ink-2); max-width: 62ch; font-size: clamp(1rem, 1.4vw, 1.15rem); }
+
+/* ── HOW WE USE AI ── */
+.uses { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(14px, 2vw, 22px); margin-top: clamp(36px, 5vw, 56px); }
+@media (max-width: 860px) { .uses { grid-template-columns: 1fr; } }
+.use {
+  background: var(--paper);
+  border: 1px solid var(--hair);
+  border-radius: 4px;
+  padding: clamp(22px, 3vw, 34px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.use-kicker {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--blue-ink);
+}
+.use h3 { font-family: var(--font-display); font-size: clamp(1.45rem, 2.4vw, 1.9rem); font-weight: 800; line-height: 1.05; }
+.use p { color: var(--ink-2); font-size: 15.5px; }
+.use-proof {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--hair);
+  font-size: 14px;
+  color: var(--ink-3);
+}
+.use-proof a { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid var(--blue); }
+.use-proof a:hover { background: rgba(42,165,234,.12); }
+
+/* ── FEATURED ── */
+.feature {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: clamp(26px, 4.4vw, 64px);
+  align-items: center;
+  padding: clamp(36px, 5vw, 56px) 0;
+}
+.feature + .feature { border-top: 1px solid var(--hair); }
+.feature.flip .feature-media { order: 2; }
+@media (max-width: 900px) {
+  .feature { grid-template-columns: 1fr; }
+  .feature.flip .feature-media { order: 0; }
+}
+.feature-media {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  border-radius: 4px;
+  overflow: hidden;
+  background: linear-gradient(140deg, var(--paper-3), var(--paper-2));
+  border: 1px solid var(--hair);
+}
+.feature-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.feature-media .wood-mark {
+  position: absolute; right: 14px; bottom: 14px;
+  width: clamp(84px, 11vw, 118px); height: auto;
+  background: var(--paper); border-radius: 10px; padding: 8px;
+  box-shadow: 0 6px 22px rgba(12,22,34,.18);
+}
+.feature-tag {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-display); font-size: 12px; font-weight: 700;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2);
+}
+.feature h3 {
+  font-family: var(--font-display); font-weight: 900;
+  font-size: clamp(2rem, 3.8vw, 3rem); line-height: .98; letter-spacing: -.015em;
+  margin-top: 12px; text-wrap: balance;
+}
+.feature p.lead { margin-top: 14px; color: var(--ink-2); max-width: 54ch; }
+
+.roster { list-style: none; margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; }
+@media (max-width: 520px) { .roster { grid-template-columns: 1fr; } }
+.roster li { font-size: 14.5px; line-height: 1.4; display: grid; grid-template-columns: auto 1fr; gap: 9px; align-items: start; }
+.roster li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); margin-top: 7px; }
+.roster b { font-weight: 600; color: var(--ink); }
+.roster span { color: var(--ink-2); }
+.feature.wood .roster li::before { background: var(--wood); }
+
+.feature-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.btn-wood { background: var(--wood); color: var(--paper); }
+.btn-wood:hover { background: var(--ink); transform: translateY(-2px); }
+.feature-note { margin-top: 12px; font-size: 13.5px; color: var(--ink-3); }
+
+/* ── ALL SOLUTIONS ── */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: clamp(28px, 4vw, 40px); }
+.filter {
+  font-family: var(--font-display); font-size: 14px; font-weight: 700; letter-spacing: .06em;
+  padding: 9px 16px; border-radius: 100px; border: 1px solid var(--hair);
+  background: var(--paper); color: var(--ink-2); cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.filter:hover { border-color: var(--ink-3); color: var(--ink); }
+.filter[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.filter-count { opacity: .6; margin-left: 4px; font-variant-numeric: tabular-nums; }
+
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 1.8vw, 20px); margin-top: 24px; }
+@media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px)  { .grid { grid-template-columns: 1fr; } }
+
+.card {
+  display: flex; flex-direction: column;
+  background: var(--paper); border: 1px solid var(--hair); border-radius: 4px; overflow: hidden;
+  transition: border-color .3s ease, transform .35s var(--ease);
+}
+.card:hover { border-color: var(--ink-3); transform: translateY(-3px); }
+.card[hidden] { display: none; }
+.card-media { position: relative; aspect-ratio: 16 / 10; background: linear-gradient(140deg, var(--paper-3), var(--paper-2)); overflow: hidden; }
+.card-media img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.9); transition: transform 1s var(--ease); }
+.card:hover .card-media img { transform: scale(1.04); }
+.badges { position: absolute; left: 10px; top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.badge {
+  font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: .14em;
+  text-transform: uppercase; padding: 5px 9px; border-radius: 100px;
+  background: rgba(12,22,34,.72); color: #fff; backdrop-filter: blur(6px);
+}
+.badge.ai { background: var(--blue-ink); }
+.badge.product { background: var(--wood); }
+
+.card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 9px; flex: 1; }
+.card-sector { font-family: var(--font-display); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
+.card h3 { font-family: var(--font-display); font-size: 1.55rem; font-weight: 900; line-height: 1.02; letter-spacing: -.01em; }
+.card p { font-size: 15px; color: var(--ink-2); }
+.card .benefit { color: var(--ink); padding-left: 12px; border-left: 2px solid var(--blue); font-size: 14.5px; }
+.card .ai-note { font-size: 14px; color: var(--blue-ink); }
+.card .ai-note b { font-weight: 600; }
+
+.card-link {
+  margin-top: auto; padding-top: 12px;
+  display: inline-flex; align-items: center; gap: 7px;
+  font-family: var(--font-display); font-size: 13.5px; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase; text-decoration: none;
+  color: var(--ink); align-self: flex-start;
+  border-bottom: 1.5px solid var(--blue); padding-bottom: 3px;
+}
+.card-link .arw { transition: transform .25s var(--ease); }
+.card-link:hover .arw { transform: translateX(3px); }
+.card-link.demo { color: var(--blue-ink); }
+.card-link.request { border-bottom-color: var(--hair); color: var(--ink-2); }
+.card-link.request:hover { border-bottom-color: var(--ink-3); color: var(--ink); }
+
+.legend { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 13.5px; color: var(--ink-3); }
+.legend b { color: var(--ink-2); font-weight: 600; }
+
+/* ── BENEFITS ── */
+.benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--hair); border: 1px solid var(--hair); border-radius: 4px; overflow: hidden; margin-top: clamp(36px, 5vw, 56px); }
+@media (max-width: 900px) { .benefits { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .benefits { grid-template-columns: 1fr; } }
+.benefit-cell { background: var(--paper); padding: clamp(22px, 2.8vw, 32px); }
+.benefit-cell h3 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; display: flex; align-items: baseline; gap: 10px; }
+.benefit-cell h3::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--blue); flex: none; }
+.benefit-cell p { margin-top: 10px; font-size: 15px; color: var(--ink-2); }
+.benefit-cell .eg { margin-top: 10px; font-size: 13.5px; color: var(--ink-3); }
+
+/* ── GUARDRAILS ── */
+.rails { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(18px, 2.6vw, 30px) clamp(26px, 4vw, 56px); margin-top: clamp(36px, 5vw, 56px); }
+@media (max-width: 820px) { .rails { grid-template-columns: 1fr; } }
+.rail-item { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start; }
+.rail-check {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--ink); color: var(--paper);
+  display: grid; place-items: center; font-size: 15px; line-height: 1; margin-top: 2px;
+}
+.rail-item h3 { font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; line-height: 1.1; }
+.rail-item p { margin-top: 6px; font-size: 15px; color: var(--ink-2); }
+.rail-item .where { margin-top: 6px; font-size: 13.5px; color: var(--ink-3); }
+
+/* ── CTA ── */
+#p-cta { background: var(--ink); color: var(--paper); padding: clamp(80px, 11vw, 136px) 0; }
+#p-cta .eyebrow { color: rgba(244,242,238,.6); }
+#p-cta .p-title { color: var(--paper); }
+#p-cta .p-title .accent { color: var(--blue); }
+#p-cta .p-sub { color: rgba(244,242,238,.72); }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.btn-light { background: var(--paper); color: var(--ink); }
+.btn-light:hover { background: var(--blue); color: #fff; transform: translateY(-2px); }
+.btn-line { border: 1px solid rgba(244,242,238,.4); color: var(--paper); }
+.btn-line:hover { background: rgba(244,242,238,.1); border-color: var(--paper); transform: translateY(-2px); }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo" aria-label="Tech Box Solutions — home">
+      <img class="nav-logo-mark" src="/assets/logo-icon-transparent.png" alt="" width="38" height="38">
+      <span>
+        <span class="nav-logo-name">Tech Box Solutions</span>
+        <span class="nav-logo-tag">Websites · Tools · AI</span>
+      </span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/portfolio/" aria-current="page">Portfolio</a></li>
+      <li><a href="/#woodchuck">Woodchuck</a></li>
+      <li><a href="/#shop">Shop</a></li>
+      <li><a href="/#range">Range</a></li>
+      <li><a href="/#approach">Approach</a></li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:+12402859512" class="nav-call" aria-label="Call Tech Box Solutions at (240) 285-9512">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/>
+        </svg>
+      </a>
+      <a href="/#contact" class="nav-cta">Start a Project</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<!-- ── HERO ── -->
+<section id="p-hero">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio</div>
+    <h1 class="p-h1">AI does the busywork. <span class="accent">People make the call.</span></h1>
+    <p class="p-lede">
+      The software and AI Tech Box Solutions has built for small businesses — tree crews,
+      an events company, a life insurance team, owner-operators in the trades — and how the
+      AI inside it earns its keep.
+    </p>
+    <div class="p-stats">
+      <div class="p-stat"><b>10</b><span>Claude agents running one tree service's back office</span></div>
+      <div class="p-stat"><b>3</b><span>AI systems in daily production use</span></div>
+      <div class="p-stat"><b>2–6 wk</b><span>Typical time from first conversation to live</span></div>
+      <div class="p-stat"><b>Every</b><span>outbound AI message approved by a person first</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW WE USE AI ── -->
+<section class="p-sec alt" id="ai">
+  <div class="wrap">
+    <div class="eyebrow">How we use AI</div>
+    <h2 class="p-title">Four ways AI shows up in <span class="accent">a small business.</span></h2>
+    <p class="p-sub">Each pattern below is running in a real build, linked so you can see it.</p>
+
+    <div class="uses">
+      <article class="use rise">
+        <div class="use-kicker">Agents</div>
+        <h3>A back office that runs itself overnight</h3>
+        <p>
+          A team of Claude agents reads every text, email and call as it lands, matches it to a
+          customer, drafts follow-ups on stale estimates and overdue invoices, and writes a
+          5:30 AM briefing of the day's crews and money owed. Fast models handle triage;
+          stronger ones handle analysis.
+        </p>
+        <div class="use-proof">See it in the <a href="#command-center">Monster Tree Command Center</a> — live demo below.</div>
+      </article>
+
+      <article class="use rise">
+        <div class="use-kicker">AI in the product</div>
+        <h3>An assistant built into the software you buy</h3>
+        <p>
+          Woodchuck ships with two agents. Chuck works the app alongside the owner — finding drop
+          sites, preparing dispatches, answering questions about the operation. Hazel answers
+          support questions at any hour. When Chuck wants to change something, he proposes it
+          and the owner confirms.
+        </p>
+        <div class="use-proof">See it in <a href="#woodchuck">Woodchuck</a>.</div>
+      </article>
+
+      <article class="use rise">
+        <div class="use-kicker">Data upkeep</div>
+        <h3>AI that fills in the tedious parts</h3>
+        <p>
+          An owner types a tree's name and Claude fills in its size, sun, soil, deer resistance
+          and disease notes against a fixed schema, then finds a freely licensed photo. A weekly
+          check fills any gaps. A person reviews every entry, and Claude never touches price,
+          stock or names.
+        </p>
+        <div class="use-proof">See it in the <a href="#tree-finder">Replacement Tree Finder</a> — open to try.</div>
+      </article>
+
+      <article class="use rise">
+        <div class="use-kicker">How we build</div>
+        <h3>A small studio that ships like a large one</h3>
+        <p>
+          We build with Claude Code and produce imagery and video with Higgsfield. That is how a
+          focused team takes a problem from first conversation to working software in weeks,
+          at a price a small business can carry.
+        </p>
+        <div class="use-proof">Every photograph on this page was generated for it.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURED ── -->
+<section class="p-sec" id="featured">
+  <div class="wrap">
+    <div class="eyebrow">Featured builds</div>
+    <h2 class="p-title">Two you can <span class="accent">click into right now.</span></h2>
+
+    <article class="feature" id="command-center">
+      <div class="feature-media">
+        <img src="/assets/media/command-center.webp" alt="A small trade business's office desk at first light" loading="lazy" decoding="async" onerror="this.remove()">
+      </div>
+      <div>
+        <span class="feature-tag"><span class="badge ai">AI-powered</span> Tree care · Custom build</span>
+        <h3>Monster Tree Command Center</h3>
+        <p class="lead">
+          One home for a tree service's customers, jobs, money and conversations — with ten
+          Claude agents doing the busywork. Texts, email, calls and Telegram land in one inbox,
+          QuickBooks and the job scheduler feed the numbers, and anything going to a customer
+          waits in an approval queue until a person sends it.
+        </p>
+        <ul class="roster" aria-label="The ten agents">
+          <li><div><b>Command</b> <span>answers from live data</span></div></li>
+          <li><div><b>Inbox Triage</b> <span>sorts every message</span></div></li>
+          <li><div><b>Follow-up</b> <span>drafts nudges nightly</span></div></li>
+          <li><div><b>Morning Briefing</b> <span>the day at 5:30 AM</span></div></li>
+          <li><div><b>Sales Coach</b> <span>close rates by rep and source</span></div></li>
+          <li><div><b>CFO</b> <span>monthly review from QuickBooks</span></div></li>
+          <li><div><b>Marketing team</b> <span>strategist, campaigns, copy</span></div></li>
+          <li><div><b>Compass</b> <span>keeps agents on the owners' goals</span></div></li>
+        </ul>
+        <div class="feature-actions">
+          <a class="btn btn-solid" href="https://techbox-command-center-demo.netlify.app/" target="_blank" rel="noopener">Try the live demo ↗</a>
+        </div>
+        <p class="feature-note">The demo runs on fictional sample data. Try asking Command who owes money.</p>
+      </div>
+    </article>
+
+    <article class="feature flip wood" id="woodchuck">
+      <div class="feature-media">
+        <img src="/assets/media/chip-drop.webp" alt="Fresh wood chips beside a chipper on a gravel lot" loading="lazy" decoding="async" onerror="this.remove()">
+        <img class="wood-mark" src="/assets/woodchuck-logo.webp" alt="" width="462" height="405" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <span class="feature-tag"><span class="badge product">Our product</span><span class="badge ai">AI-powered</span></span>
+        <h3>Woodchuck</h3>
+        <p class="lead">
+          Chip drop dispatch for tree care companies. It ranks drop sites by what the detour
+          really costs — fuel, drive time, drop fees, crew labor — confirms the site is ready,
+          and sends directions into the crew's group chat. It started as a custom tool for one
+          crew and worked well enough to become a product any tree company can subscribe to.
+        </p>
+        <ul class="roster" aria-label="Built-in agents">
+          <li><div><b>Chuck</b> <span>works the app with the owner</span></div></li>
+          <li><div><b>Hazel</b> <span>answers support any hour</span></div></li>
+          <li><div><b>True-cost ranking</b> <span>by detour, fees, labor</span></div></li>
+          <li><div><b>Crew-chat dispatch</b> <span>Slack, Teams, WhatsApp and more</span></div></li>
+        </ul>
+        <div class="feature-actions">
+          <a class="btn btn-wood" href="https://woodchuck.techboxsolution.com/" target="_blank" rel="noopener">Visit Woodchuck ↗</a>
+        </div>
+        <p class="feature-note">$99 per crew a month · first month free.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ── ALL SOLUTIONS ── -->
+<section class="p-sec alt" id="solutions">
+  <div class="wrap">
+    <div class="eyebrow">All solutions</div>
+    <h2 class="p-title">Built for how each business <span class="accent">actually works.</span></h2>
+    <p class="p-sub">Tools that hold a client's own data are available as a walkthrough. Everything public opens directly.</p>
+
+    <div class="filters" role="group" aria-label="Filter solutions">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">All<span class="filter-count"></span></button>
+      <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI-powered<span class="filter-count"></span></button>
+      <button class="filter" type="button" data-filter="product" aria-pressed="false">Our products<span class="filter-count"></span></button>
+      <button class="filter" type="button" data-filter="tool" aria-pressed="false">Custom tools<span class="filter-count"></span></button>
+      <button class="filter" type="button" data-filter="site" aria-pressed="false">Websites<span class="filter-count"></span></button>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <article class="card" data-kind="ai tool">
+        <div class="card-media">
+          <img src="/assets/media/command-center.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+          <div class="badges"><span class="badge ai">AI-powered</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Tree care</div>
+          <h3>Monster Tree Command Center</h3>
+          <p>Customers, jobs, money and every conversation in one place, run by ten Claude agents.</p>
+          <p class="benefit">The office runs before anyone opens it: leads triaged as they land, follow-ups drafted overnight.</p>
+          <a class="card-link demo" href="https://techbox-command-center-demo.netlify.app/" target="_blank" rel="noopener">Live demo <span class="arw">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="ai product">
+        <div class="card-media">
+          <img src="/assets/media/chip-drop.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+          <div class="badges"><span class="badge product">Product</span><span class="badge ai">AI-powered</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Tree care · Subscription</div>
+          <h3>Woodchuck</h3>
+          <p>Chip drop dispatch that ranks drop sites by the true cost of the detour and sends the crew.</p>
+          <p class="benefit">A full truck finds the cheapest place to dump in three taps.</p>
+          <a class="card-link" href="https://woodchuck.techboxsolution.com/" target="_blank" rel="noopener">Open <span class="arw">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="ai tool" id="tree-finder">
+        <div class="card-media">
+          <img src="/assets/media/tree-finder.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+          <div class="badges"><span class="badge ai">AI-powered</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Tree care · Crew tool</div>
+          <h3>Replacement Tree Finder</h3>
+          <p>Crews answer a few questions with the customer and get the top three trees, with price, stock and a to-scale drawing.</p>
+          <p class="benefit">The right replacement tree recommended on the spot, while the customer is standing there.</p>
+          <p class="ai-note"><b>AI:</b> Claude fills in each new tree's details and keeps the catalog complete.</p>
+          <a class="card-link" href="https://monster-tree-finder.netlify.app/" target="_blank" rel="noopener">Open <span class="arw">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="product">
+        <div class="card-media">
+          <img src="/assets/media/techbox-shop.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+          <div class="badges"><span class="badge product">Product</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Trades · Templates</div>
+          <h3>TechBox Shop</h3>
+          <p>Pricing charts, quote sheets and print tools for owner-operators, priced once with no account needed.</p>
+          <p class="benefit">Tested pricing tools a one-truck business can use the same afternoon.</p>
+          <a class="card-link" href="https://shop.techboxsolution.com/" target="_blank" rel="noopener">Open <span class="arw">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="tool">
+        <div class="card-media">
+          <img src="/assets/media/eddm-tracker.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Direct mail · Dashboard</div>
+          <h3>EDDM Tracker</h3>
+          <p>Ties every lead to the exact mail route that produced it, automatically.</p>
+          <p class="benefit">Every mailer dollar traced to the streets that called back.</p>
+          <a class="card-link request" href="/?walkthrough=EDDM%20Tracker#contact">Walkthrough on request <span class="arw">→</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="tool">
+        <div class="card-media">
+          <img src="/assets/media/fleetview.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Fleet &amp; equipment</div>
+          <h3>FleetView</h3>
+          <p>Watches mileage and calendar intervals for every truck and machine, and flags what's due.</p>
+          <p class="benefit">Maintenance caught while it's still maintenance.</p>
+          <a class="card-link request" href="/?walkthrough=FleetView#contact">Walkthrough on request <span class="arw">→</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="tool">
+        <div class="card-media">
+          <img src="/assets/media/fieldwork-ledger.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Field operations</div>
+          <h3>Fieldwork Ledger</h3>
+          <p>Scheduling and job records for a crew that works from trucks, all on a phone.</p>
+          <p class="benefit">The paperwork finishes itself before the crew leaves the site.</p>
+          <a class="card-link request" href="/?walkthrough=Fieldwork%20Ledger#contact">Walkthrough on request <span class="arw">→</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="tool">
+        <div class="card-media">
+          <img src="/assets/media/agent-crm.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Life insurance · Seven-agent team</div>
+          <h3>Agent CRM</h3>
+          <p>Leads sync from each agent's own spreadsheet every 15 minutes and move through the pipeline as calls are logged.</p>
+          <p class="benefit">Agents spend the day selling, and quotes only show what the carrier guide actually says.</p>
+          <a class="card-link request" href="/?walkthrough=Agent%20CRM#contact">Walkthrough on request <span class="arw">→</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="tool">
+        <div class="card-media">
+          <img src="/assets/media/stewpendous-cc.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Live events · Stewpendous Productions</div>
+          <h3>Stewpendous Command Center</h3>
+          <p>Schedules recurring trivia nights, assigns hosts and fill-ins, and logs what each room costs.</p>
+          <p class="benefit">One place to see who's hosting where, and whether the room pays for itself.</p>
+          <a class="card-link request" href="/?walkthrough=Stewpendous%20Command%20Center#contact">Walkthrough on request <span class="arw">→</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="tool">
+        <div class="card-media">
+          <img src="/assets/media/stewpendous-radar.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Live events · Market research</div>
+          <h3>Stewpendous Radar</h3>
+          <p>Maps every Chicago trivia venue, night and competing host, then surfaces the rooms sitting open.</p>
+          <p class="benefit">Pitch the venues that are available, not the ones already spoken for.</p>
+          <a class="card-link request" href="/?walkthrough=Stewpendous%20Radar#contact">Walkthrough on request <span class="arw">→</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="tool">
+        <div class="card-media">
+          <img src="/assets/media/carddesk.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Collectibles &amp; resale</div>
+          <h3>CardDesk</h3>
+          <p>A reseller terminal with live eBay comps, a watchlist and full profit-and-loss tracking.</p>
+          <p class="benefit">Know whether a deal is worth it before the money leaves your hands.</p>
+          <a class="card-link request" href="/?walkthrough=CardDesk#contact">Walkthrough on request <span class="arw">→</span></a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="site">
+        <div class="card-media">
+          <img src="/assets/media/af-environmental.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+        <div class="card-body">
+          <div class="card-sector">Rugged services · Slippery Rock, PA</div>
+          <h3>AF Environmental</h3>
+          <p>A handyman, fence and deck crew's website, built to win quotes across three counties.</p>
+          <p class="benefit">A small crew that looks as established online as the work it does.</p>
+          <a class="card-link" href="https://afenvironmental-services.com/" target="_blank" rel="noopener">Visit site <span class="arw">↗</span></a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="legend">
+      <span><b>Live demo</b> — the real software on fictional data</span>
+      <span><b>Open</b> — public, try it now</span>
+      <span><b>Walkthrough</b> — holds a client's data, so we show it live on a call</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── BENEFITS ── -->
+<section class="p-sec" id="benefits">
+  <div class="wrap">
+    <div class="eyebrow">What it means for a small business</div>
+    <h2 class="p-title">The same results larger companies <span class="accent">buy software teams for.</span></h2>
+
+    <div class="benefits">
+      <div class="benefit-cell rise">
+        <h3>Hours back every week</h3>
+        <p>Triage, follow-ups, briefings and data entry run on their own.</p>
+        <div class="eg">Command Center · Agent CRM · Fieldwork Ledger</div>
+      </div>
+      <div class="benefit-cell rise">
+        <h3>Decisions on real numbers</h3>
+        <p>Which ads pay, which routes convert, which jobs make money.</p>
+        <div class="eg">EDDM Tracker · Woodchuck · CFO and Sales Coach agents</div>
+      </div>
+      <div class="benefit-cell rise">
+        <h3>Nothing slips through</h3>
+        <p>Stale estimates, overdue invoices and due maintenance get flagged before they cost you.</p>
+        <div class="eg">Follow-up agent · FleetView</div>
+      </div>
+      <div class="benefit-cell rise">
+        <h3>Built for the field</h3>
+        <p>Runs on a phone, in the truck, inside the group chat the crew already uses.</p>
+        <div class="eg">Woodchuck · Tree Finder · Fieldwork Ledger</div>
+      </div>
+      <div class="benefit-cell rise">
+        <h3>Shaped around your business</h3>
+        <p>Your workflow, your data, your brand. Built in weeks, at a fixed price.</p>
+        <div class="eg">Every custom build on this page</div>
+      </div>
+      <div class="benefit-cell rise">
+        <h3>You stay in control</h3>
+        <p>AI drafts and recommends. A person approves anything that reaches a customer.</p>
+        <div class="eg">Approval queue · Chuck's proposals</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── GUARDRAILS ── -->
+<section class="p-sec alt" id="guardrails">
+  <div class="wrap">
+    <div class="eyebrow">How we keep AI accountable</div>
+    <h2 class="p-title">Guardrails built in, <span class="accent">from day one.</span></h2>
+    <p class="p-sub">Small businesses can't afford an AI that goes rogue on a customer. These rules are in the code of the builds above.</p>
+
+    <ul class="rails">
+      <li class="rail-item">
+        <span class="rail-check" aria-hidden="true">✓</span>
+        <div>
+          <h3>A person approves anything that leaves the building</h3>
+          <p>Agents draft texts and emails into an approval queue. Woodchuck's Chuck proposes changes and waits for the owner to confirm.</p>
+          <div class="where">Command Center · Woodchuck</div>
+        </div>
+      </li>
+      <li class="rail-item">
+        <span class="rail-check" aria-hidden="true">✓</span>
+        <div>
+          <h3>Every agent action is logged</h3>
+          <p>Each run and every change it makes is recorded, so an owner can see exactly what the AI did and why.</p>
+          <div class="where">Command Center</div>
+        </div>
+      </li>
+      <li class="rail-item">
+        <span class="rail-check" aria-hidden="true">✓</span>
+        <div>
+          <h3>AI fills gaps and leaves your decisions alone</h3>
+          <p>Claude completes missing tree details, but price, stock, names and any photo you set stay yours. New entries wait for review.</p>
+          <div class="where">Replacement Tree Finder</div>
+        </div>
+      </li>
+      <li class="rail-item">
+        <span class="rail-check" aria-hidden="true">✓</span>
+        <div>
+          <h3>When the data isn't there, it says so</h3>
+          <p>Answers come from the business's own records and fixed schemas. A missing guide row is reported as missing.</p>
+          <div class="where">Agent CRM · Tree Finder</div>
+        </div>
+      </li>
+      <li class="rail-item">
+        <span class="rail-check" aria-hidden="true">✓</span>
+        <div>
+          <h3>Each agent sees only what its job needs</h3>
+          <p>Data access is set per agent. In the CRM, agents see their own leads and team totals with no client details.</p>
+          <div class="where">Command Center · Agent CRM</div>
+        </div>
+      </li>
+      <li class="rail-item">
+        <span class="rail-check" aria-hidden="true">✓</span>
+        <div>
+          <h3>Usage is capped</h3>
+          <p>Daily limits per business keep AI costs predictable, so a busy week never becomes a surprise bill.</p>
+          <div class="where">Woodchuck</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section id="p-cta">
+  <div class="wrap">
+    <div class="eyebrow">Next</div>
+    <h2 class="p-title">What should AI be handling <span class="accent">in your business?</span></h2>
+    <p class="p-sub">Tell us where the hours go. We'll tell you plainly what AI can take off your plate, and what it can't.</p>
+    <div class="cta-actions">
+      <a class="btn btn-light" href="/#contact">Start a conversation</a>
+      <a class="btn btn-line" href="tel:+12402859512">Call (240) 285-9512</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-name">Tech Box Solutions</div>
+        <div class="footer-tag">Websites · Custom Tools · AI for Small Business</div>
+        <div class="footer-tag">Proudly serving Frederick County, Maryland.</div>
+        <a class="footer-phone" href="tel:+12402859512">(240) 285-9512</a>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/portfolio/">Portfolio</a></li>
+        <li><a href="/#woodchuck">Woodchuck</a></li>
+        <li><a href="https://shop.techboxsolution.com/">Shop</a></li>
+        <li><a href="/#range">Range</a></li>
+        <li><a href="/#approach">Approach</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-base">
+      <span>© 2026 Tech Box Solutions. All rights reserved.</span>
+      <span>Every business deserves a solution that feels like them.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── FILTERS ───────────────────────────────────────────────────
+// Cards carry their categories in data-kind. With JS off every card
+// simply shows, so the page never depends on this.
+(function () {
+  var cards = [].slice.call(document.querySelectorAll('#grid .card'));
+  var buttons = [].slice.call(document.querySelectorAll('.filter'));
+
+  function matches(card, f) {
+    return f === 'all' || card.getAttribute('data-kind').split(' ').indexOf(f) !== -1;
+  }
+
+  buttons.forEach(function (b) {
+    var f = b.getAttribute('data-filter');
+    var n = cards.filter(function (c) { return matches(c, f); }).length;
+    b.querySelector('.filter-count').textContent = n;
+
+    b.addEventListener('click', function () {
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      cards.forEach(function (c) { c.hidden = !matches(c, f); });
+    });
+  });
+})();
+
+// ── NAV HAIRLINE ──────────────────────────────────────────────
+(function () {
+  var nav = document.querySelector('nav');
+  var on = function () { nav.classList.toggle('stuck', window.scrollY > 12); };
+  on();
+  window.addEventListener('scroll', on, { passive: true });
+})();
+
+// ── SCROLL REVEAL ─────────────────────────────────────────────
+(function () {
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.rise').forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.rise').forEach(function (el, i) {
+    el.style.transitionDelay = (i % 3) * 70 + 'ms';
+    io.observe(el);
+  });
+})();
+</script>
+</body>
+</html>
