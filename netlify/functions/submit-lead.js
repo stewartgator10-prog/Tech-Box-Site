@@ -9,12 +9,49 @@
 //  Optional:
 //    FORMSPREE_ENDPOINT           e.g. https://formspree.io/f/xojonvjy
 //                                 (defaults to the existing form if unset)
+//    DEFAULT_TENANT_ID            fallback tenant when the hostname is unknown
+//
+//  TENANCY (P0-35)
+//  A lead belongs to whoever owns the website it was submitted from. The
+//  hostname is resolved against public.tenant_domains. This replaces the
+//  column DEFAULT on contacts.tenant_id, which worked only while there was
+//  exactly one customer and silently misfiled anything else.
 // ============================================================================
 
 const { createClient } = require('@supabase/supabase-js');
 
 const FORMSPREE_ENDPOINT =
   process.env.FORMSPREE_ENDPOINT || 'https://formspree.io/f/xojonvjy';
+
+// The hostname the browser actually used, normalised: lowercase, no port.
+// Netlify sets x-forwarded-host behind its proxy; `host` is the fallback.
+function resolveHostname(event) {
+  const headers = event.headers || {};
+  const raw =
+    headers['x-forwarded-host'] ||
+    headers['host'] ||
+    (headers['origin'] || '').replace(/^https?:\/\//, '');
+  return String(raw || '').split(',')[0].trim().split(':')[0].toLowerCase();
+}
+
+async function resolveTenantId(supabase, hostname) {
+  if (hostname) {
+    const { data, error } = await supabase
+      .from('tenant_domains')
+      .select('tenant_id')
+      .eq('domain', hostname)
+      .maybeSingle();
+    if (error) console.error('tenant_domains lookup failed:', error.message);
+    if (data && data.tenant_id) return data.tenant_id;
+    console.warn(`No tenant registered for hostname "${hostname}".`);
+  }
+  // Never drop a lead over a missing mapping. Fall back, loudly.
+  if (process.env.DEFAULT_TENANT_ID) {
+    console.warn('Falling back to DEFAULT_TENANT_ID.');
+    return process.env.DEFAULT_TENANT_ID;
+  }
+  return null;
+}
 
 exports.handler = async (event) => {
   if (event.httpMethod !== 'POST') {
@@ -53,11 +90,26 @@ exports.handler = async (event) => {
       const supabase = createClient(SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, {
         auth: { persistSession: false },
       });
-      const { error } = await supabase.from('contacts').insert({
-        name, business, email, phone, industry, message,
-        source: 'website form', stage: 'lead',
-      });
-      if (error) console.error('Supabase insert error:', error.message);
+
+      const hostname = resolveHostname(event);
+      const tenantId = await resolveTenantId(supabase, hostname);
+
+      if (!tenantId) {
+        // No mapping and no fallback. Writing the row would either fail on a
+        // NOT NULL or land in the wrong tenant — both worse than skipping the
+        // DB write, because the Formspree email below still catches the lead.
+        console.error(
+          `Refusing to insert: no tenant for "${hostname}". ` +
+          'Add a row to public.tenant_domains or set DEFAULT_TENANT_ID.'
+        );
+      } else {
+        const { error } = await supabase.from('contacts').insert({
+          tenant_id: tenantId,
+          name, business, email, phone, industry, message,
+          source: 'website form', stage: 'lead',
+        });
+        if (error) console.error('Supabase insert error:', error.message);
+      }
     } catch (err) {
       // Don't fail the whole request if the DB write hiccups — the email below
       // is the safety net so a lead is never lost.
