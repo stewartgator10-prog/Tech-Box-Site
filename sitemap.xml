@@ -14,9 +14,15 @@
   </url>
   <url>
     <loc>https://techboxsolution.com/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://techboxsolution.com/blog/does-your-small-business-need-a-crm.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://techboxsolution.com/blog/why-email-marketing-still-beats-social-media-for-small-businesses.html</loc>
